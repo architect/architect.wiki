@@ -2,3 +2,9 @@ Welcome to the arc-workflows wiki! Currently we're using this space to collect f
 
 Workflow Improvements
 - Ability to install a module to one function (without `npm i`) https://github.com/arc-repos/arc-workflows/issues/3
+
+Create Improvements
+- bake logs into an endpoint on gateway https://github.com/arc-repos/arc-workflows/issues/2
+
+Other
+- support binary lambdas https://github.com/arc-repos/arc-workflows/issues/12
