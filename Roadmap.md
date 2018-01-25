@@ -5,6 +5,7 @@ Workflow Improvements
 
 Create Improvements
 - bake logs into an endpoint on gateway https://github.com/arc-repos/arc-workflows/issues/2
+- Document required IAM Roles https://github.com/arc-repos/arc-docs/issues/26
 
 Other
 - support binary lambdas https://github.com/arc-repos/arc-workflows/issues/12
